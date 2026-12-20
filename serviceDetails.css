@@ -130,7 +130,13 @@ hr {
     background-color: gray;
 }
 
+section {
+    display: none;
+}
 
+section.active {
+    display: block;
+}
 
 
 
@@ -183,5 +189,13 @@ hr {
         padding: 0.6rem;
         padding-left: 1rem;
         padding-right: 1rem;
+    }
+
+    section {
+       display: none;
+    }
+
+    section.active {
+       display: block;
     }
 }
