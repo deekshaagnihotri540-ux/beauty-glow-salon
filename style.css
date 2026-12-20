@@ -82,7 +82,7 @@
     width: 0;
     max-width: 55%;
     font-size: clamp(18px, 3vw, 32px);
-    animation: typing 4s steps(25) infinite;
+    animation: typing 4s steps(17) infinite;
     border-right: 2px solid brown;
 }
 
