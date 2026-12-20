@@ -521,6 +521,7 @@
         animation: mobileTyping 4s steps(17, end) infinite;;
         border-right: none;
         font-size: 24px;
+        clip-path: inset(0 100% 0 0);
     }
 
     @keyframes mobileTyping {
@@ -529,6 +530,12 @@
         }
         50%, 90% {
             width: 19ch;
+        }
+        0%, 100% {
+            clip-path: inset(0 100% 0 0);
+        }
+        50%, 90% {
+           clip-path: inset(0 0 0 0);
         }
     }
 }
