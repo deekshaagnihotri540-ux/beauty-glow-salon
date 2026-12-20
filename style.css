@@ -76,32 +76,22 @@
     cursor: pointer;
 }
 
-#heroSection #div1 h1{
+#heroSection #div1 h1 {
     overflow: hidden;
     white-space: nowrap;
     width: 0;
+    max-width: 55%;
+    font-size: clamp(18px, 3vw, 32px);
     animation: typing 4s steps(25) infinite;
     border-right: 2px solid brown;
 }
 
 @keyframes typing {
-    0% {
-        width: 0;
-    }
-
-    50% {
-        width: 43%;
-    }
-
-    90% {
-        width: 43%;
-    }
-
-    100% {
-        width: 0;
-    }
+    0% { width: 0; }
+    50% { width: 20%; }
+    90% { width: 20%; }
+    100% { width: 0; }
 }
-
 
 #heroSection{
     width: 100%;
@@ -325,7 +315,7 @@
     #navouter {
        width: 100%;
        height: auto;
-       flex-wrap: wrap;
+       flex-wrap: nowrap;
        justify-content: space-between;
        align-items: center;
     }
@@ -340,6 +330,7 @@
         flex-direction: row;
         flex-wrap: nowrap;
         align-items: center;
+        
     }
 
     #navlogo p {
@@ -348,6 +339,7 @@
 
     .menu-btn {
         display: block;
+        margin-right: 1rem;
     }
 
     #navouter > div:last-child {
@@ -369,6 +361,29 @@
        margin: 5px;
        padding: 10px 15px;
     }
+
+    #heroSection #div1 h1 {
+    width: 0;
+    animation: typing 4s steps(25) infinite;
+}
+
+@keyframes typing {
+    0% {
+        width: 0;
+    }
+
+    50% {
+        width: 100%;
+    }
+
+    90% {
+        width: 100%;
+    }
+
+    100% {
+        width: 0;
+    }
+}
 
     #heroSection {
         width: 100%;
