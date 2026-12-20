@@ -88,8 +88,8 @@
 
 @keyframes typing {
     0% { width: 0; }
-    50% { width: 20%; }
-    90% { width: 20%; }
+    50% { width: 45%; }
+    90% { width: 45%; }
     100% { width: 0; }
 }
 
