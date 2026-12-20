@@ -362,29 +362,7 @@
        padding: 10px 15px;
     }
 
-    #heroSection #div1 h1 {
-      width: 0;
-      animation: typing 4s steps(25) infinite;
-   }
-
-@keyframes typing {
-    0% {
-        width: 0;
-    }
-
-    50% {
-        width: 100%;
-    }
-
-    90% {
-        width: 100%;
-    }
-
-    100% {
-        width: 0;
-    }
-}
-
+    
     #heroSection {
         width: 100%;
         height: auto;
