@@ -508,4 +508,27 @@
         display: flex;
         gap: 20px;
     }
+
+    #heroSection #div1 h1 {
+        display: inline-block;
+        width: auto;
+        max-width: 100%;
+        padding-left: 0;
+        margin-left: 1.6rem;
+        white-space: nowrap;
+        overflow: visible;
+        clip-path: none;
+        animation: none;
+        border-right: none;
+        font-size: 24px;
+    }
+
+    @keyframes mobileTyping {
+        0%, 100% {
+            width: 0;
+        }
+        50%, 90% {
+            width: 19ch;
+        }
+    }
 }
