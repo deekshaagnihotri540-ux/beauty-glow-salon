@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Appointment.css">
+</head>
+<body>
+    <div id="main">
+          <div id="formdiv">
+               <form id="bookingForm">
+                <h4>Full Name</h4>
+                <input type="text" placeholder="Enter your Full name" required>
+                <h4>Mobile Number</h4>
+                <input type="tel" placeholder="Enter your Mobile Number" pattern="[0-9]{10}" maxlength="10" required><br>
+                <h4>Select Service</h4>
+                <select required>
+                    <option value="">Choose your service</option>
+                    <option value="Makeup">Makeup</option>
+                    <option value="Hair Cut">Hair Cut</option>
+                    <option value="Skin Care">Skin Care</option>
+                    <option value="Nail Care">Nail Care</option>
+                    <option value="Spa">Spa</option>
+                </select>
+                <h4>Appointment Date</h4>
+                <input type="date" required>
+                <h4>Appointment Time</h4>
+                <input type="time" required><br>
+                <button type="submit">Book Appointment</button>
+               </form>
+               <p id="message"></p>
+          </div>
+    </div>
+    <script src="booking.js"></script>
+</body>
+</html>

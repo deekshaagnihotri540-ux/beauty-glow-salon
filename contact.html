@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+    <div id="main">
+         <nav id="navbar">
+            <div id="logodiv">
+                <img src="images\logo.png" id="navlogo">
+                <p>Beauty Glow Salon</p>
+            </div>
+            <button class ="menubtn" id="menubtn">
+                ☰
+            </button>
+            <div id="navanchor">  
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="about.html" >About</a>
+                <a href="gellery.html">Gellery</a>
+                <a href="contact.html" class="active">Contact</a>
+            </div>
+        </nav>
+
+        <section id="section1">
+            <h1>Contact Us</h1>
+            <h4 style="color: rgb(128, 117, 117);">We'd Love to Hear From You</h4>
+            <div class="container">
+                <div class="box">
+                    <h2>Our Address</h2>
+                    <h4>Shahjahanpur, UP</h4>
+                </div>
+                <div class="box">
+                    <h2>Call Us</h2>
+                    <h4>+91 XXXXX XXXXX</h4>
+                </div>
+            </div>
+        </section>
+
+        <section id="section2">
+            <h2>Send Us a Message</h2><br>
+            
+            <form>
+                <h3>Your Name</h3>
+                <input type="text" placeholder="Enter your name" required>
+
+                <h3>Email Address</h3>
+                <input type="email" placeholder="Enter your email" id="email">
+                <p id="emailError"></p>
+
+                <h3>Phone Number</h3>
+                <input type="number" placeholder="Enter your phone number" pattern="[6-9]{1}[0-9]{9}" maxlength="10" required>
+
+                <h3>Your Message</h3>
+                <textarea id="textarea" placeholder="Write your message..">
+
+                </textarea>
+
+                <button onclick="validateEmail()">Send Massage</button>
+            </form>
+
+            <div id="footer">
+                <h3>Beauty Glow Salon</h3>
+                <h4>Beauty is an Art · Every Detail Makes You Specia</h4>
+            </div>
+        </section>
+    </div>
+    <script src="contact.js"></script>
+</body>
+</html>

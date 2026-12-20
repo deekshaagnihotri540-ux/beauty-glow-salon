@@ -1,0 +1,514 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#navouter{
+   width: 100%;
+   height: 5rem;
+   background-color:#FFF0F3;
+   padding: 0.5rem;
+   display: flex;
+   justify-content: space-evenly;
+   align-items: center;
+}
+#innernavediv{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    width: auto;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 10px;
+}
+#navlogo{
+    width: 100%rem;
+    height: 4rem;
+    border-radius: 50%; 
+    margin-left: 0rem;  
+}
+#navlogo img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 50%;
+    display: block;
+}
+#innernavediv #navlogo p{
+    color: brown;
+    font-weight: bold;
+    font-size: x-large;
+    font-family:Arial, Helvetica, sans-serif;
+    width: auto;
+    white-space: nowrap;
+    margin-top: 1.2rem;
+    margin-left: 1rem;
+    
+}
+#navouter div{
+    width: 50%;
+    display: flex;
+    justify-content: space-evenly;
+}
+#navouter a{
+    text-decoration: none;
+    font-weight: bold;
+    font-size: larger;
+    color: brown;
+    margin-top: 1rem;
+}
+
+#navouter div a.active{
+    margin-top: 0.5rem;
+}
+
+#navouter a.active{
+    background-color: #E8A1B0;
+    color:white;
+    padding: 10px 15px;
+    border-radius: 10px;
+}
+.menu-btn {
+    display: none;
+    font-size: 28px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+#heroSection #div1 h1{
+    overflow: hidden;
+    white-space: nowrap;
+    width: 0;
+    animation: typing 4s steps(25) infinite;
+    border-right: 2px solid brown;
+}
+
+@keyframes typing {
+    0% {
+        width: 0;
+    }
+
+    50% {
+        width: 43%;
+    }
+
+    90% {
+        width: 43%;
+    }
+
+    100% {
+        width: 0;
+    }
+}
+
+
+#heroSection{
+    width: 100%;
+    height: 15rem;
+    background-color: #F9E1E7;
+    display: flex;
+}
+#div1{
+    width: 50%;
+    height: 15rem;
+    background-color: #F9E1E7;   
+}
+#div2{
+    width: 50%;
+    height: 15rem;
+    background-color: #F9E1E7;
+    border-radius: 40%;
+    padding-left: 4rem;
+}
+#div2 img{
+    width: 100%;
+    height: 16rem;
+    object-fit: contain;
+    padding-bottom: 1rem;
+}
+#div1 #p1{
+    font-weight: bold;
+    color: brown;
+    padding-top: 1rem;
+    padding-left: 1.5rem;
+    font-size: larger;
+}
+#div1 h1{
+    font-weight: bold;
+    color: #D63384;
+    padding-left: 1.5rem;
+}
+#div1 p{
+    padding-top: 1rem;
+    padding-left: 1.5rem;
+    font-size: larger;
+    font-weight: bold;
+    font-size:medium;
+}
+.herobtn{
+    margin-left: 1.5rem;
+    margin-top: 1rem; 
+    padding: 0.7rem; 
+    background-color: brown;
+    border: none;
+    font-weight: bold;
+    color: white;
+    border-radius: 20px;
+    padding-left: 3rem;
+    padding-right: 3rem;
+    cursor: pointer;
+}
+#section2{
+    width: 100%;
+    height: 14rem;
+    background-color:#F5F5DC;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.horizental{
+    background-color: #F5F5DC;
+    width: 100%;
+    height: 2rem;
+}
+.divider{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    height: 5rem;
+}
+.divider span{
+    flex: 1;
+    height: 1px;
+    background-color: #ccc;
+}
+.divider p{
+    font-weight: bold;
+    font-size: x-large;
+    color: brown;
+}
+#services{
+    width: 80%;
+    height: 10rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+#services .divsame{
+    height: 6rem;
+    width: 6rem;
+    border-radius: 50%;
+}
+#services .divsame .images{
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+    border-radius: 50%;
+}
+.divsame p{
+    margin-left: 1rem;
+    font-weight: bold;
+}
+#section3{
+    width: 100%;
+    height: 22rem;
+    background-color: #FDEFF3;
+    display: flex;
+}
+#section3 .section3div1{
+    width: 40%;
+    height: 22rem;
+    padding: 2rem;
+    padding-top: 3rem;
+    border-radius: 10%;
+}
+#section3 .section3div2{
+    width: 60%;
+    height: 22rem;
+    padding: 2rem;
+    padding-top: 3rem;
+}
+#salon{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10%;
+}
+.section3div2 h1{
+    color: brown;
+    font-weight: bold;
+    line-height: 4rem;
+}
+.section3div2 p{
+    font-weight: bold;
+    line-height: 1rem;
+}
+#section4{
+    height: 6rem;
+    width: 100%;
+    background-color: #FDEFF3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#section4 #section4div{
+    width: 80rem;
+    height: 5rem;
+    background-color: rgb(143, 21, 21);
+    border-radius: 20px;
+    color: white;
+    font-weight: bold;
+    padding-top: 1rem;
+    padding-left: 20rem;
+    display: flex;
+    align-items: center;
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+.fa-calendar {
+    color: white;
+    font-size: 24px;
+    padding-right: 1rem;
+   /* margin-left: 4rem;*/
+}
+.btn{
+    padding: 0.8rem;
+    margin-bottom: 1rem;
+    margin-right: 2rem;
+    border-radius: 2rem;
+    padding: 0.5rem 2rem 0.5rem 2rem;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+#pdiv{
+    margin-right: 3rem;
+    width: 100%;
+}
+#section5{
+    width: 100%;
+    height: 5rem;
+    background-color: rgb(100, 4, 4);
+}
+#section5 #section5div{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+    padding-top: 2rem;
+    margin-left: 2rem;
+}
+#icon{
+    margin-right: 2rem;
+    cursor: pointer;
+}
+
+#icon .fa-instagram{
+    background: linear-gradient(45deg, #FEDA75, #FA7E1E, #D62976, #962FBF, #4F5BD5);
+    border-radius: 15px;
+}
+
+#icon .fa-facebook{
+    color: rgb(18, 53, 209) !important;
+    margin-left: 1rem;
+}
+
+#icon .fa-youtube{
+    color: rgb(209, 18, 18) !important;
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+
+
+@media (max-width: 768px) {
+    #navouter {
+       width: 100%;
+       height: auto;
+       flex-wrap: wrap;
+       justify-content: space-between;
+       align-items: center;
+    }
+
+    #innernavediv {
+        width: auto;
+        flex-shrink: 0;
+    }
+
+    #navlogo {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        align-items: center;
+    }
+
+    #navlogo p {
+        white-space: nowrap;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    #navouter > div:last-child {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        padding: 10px;
+    }
+
+    #navouter.active > div:last-child {
+        display: flex;
+    }
+
+    #navouter > div:last-child a {
+       display: block;
+       width: fit-content;
+       margin: 5px;
+       padding: 10px 15px;
+    }
+
+    #heroSection {
+        width: 100%;
+        height: auto;
+        display: flex;
+        flex-direction: column;
+    }
+    #div1 {
+        width: 100%;
+        height: auto;
+        padding: 1rem;
+    }
+    #div2 {
+        width: 100%;
+        height: auto;
+        padding: 1rem;
+    }
+    #div1 p{
+        width: 100%;
+        white-space: normal;
+        max-width: 100%;
+        overflow-wrap: break-word;
+        box-sizing: border-box;
+    }
+    #div2 img{
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+    * {
+        box-sizing: border-box;
+    }
+    #section3 {
+        width: 100%;
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px 15px;
+        gap: 20px;
+    }
+    #section3 .section3div1 {
+        width: 100%;
+        height: auto;
+    }
+    #section3 .section3div2 {
+        width: 100%;
+        height: auto;
+        padding: 15px;
+    }
+    #salon {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+    .section3div2 h1 {
+        line-height: 1.4;
+    }
+    .section3div2 p {
+        line-height: 1.5;
+        overflow-wrap: break-word;
+        white-space: normal;
+    }
+   
+    
+    #section4 {
+        width: 100%;
+        height: auto;
+        padding: 15px;
+        display: flex;
+        justify-content: center;
+        box-sizing: border-box;
+    }
+    
+    #section4 #section4div {
+        width: 100%;
+        max-width: 600px;
+        height: auto;
+        margin: 0;
+        padding: 15px;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        box-sizing: border-box;
+    }
+
+    #section4 .fa-calendar {
+        padding: 0;
+        flex-shrink: 0;
+    }
+
+    #section4 #pdiv {
+        width: auto;
+        flex: 1;
+        min-width: 0;
+        margin: 0;
+    }
+
+    #section4 #pdiv h4 {
+        overflow-wrap: break-word;
+    }
+
+    #section4 .btn {
+        margin: 0;
+        padding: 10px;
+        flex-shrink: 0;
+        white-space: nowrap;
+    }
+
+    #section5 {
+        width: 100%;
+        height: auto;
+        padding: 15px;
+    }
+
+    #section5 #section5div {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        margin: 0;
+        padding: 10px;
+        text-align: center;
+    }
+
+    #section5 #section5div span {
+        display: none;
+    }
+
+    #icon {
+        margin: 0;
+        display: flex;
+        gap: 20px;
+    }
+}
+
+
+

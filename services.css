@@ -1,0 +1,448 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#main {
+    width: 100%;
+}
+
+nav {
+    width: 100%;
+    height: 5rem;
+    background-color: #FFF0F3;
+}
+
+#navlogo{
+    width: 4rem;
+    height: 4rem;
+    border-radius: 50%;  
+    margin: 1rem;  
+}
+
+#navlogo img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 50%;
+    display: block;
+}
+
+#navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#logodiv{
+    display: flex;
+    align-items: center;
+    justify-content:flex-start;
+    width: 40%;
+    padding-left: 6rem;
+}
+
+p{
+    font-size: larger;
+    font-weight: bold;
+    font-family:Arial, Helvetica, sans-serif;
+    color: brown;
+    padding-right: 4rem;
+}
+
+#navanchor{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 60%;
+    font-size: larger;
+    font-weight: bold;
+}
+
+#navanchor a{
+    text-decoration: none;
+    color: brown;
+}
+
+.menubtn{
+    display: none;
+}
+
+#navanchor a.active{
+    background-color: #E8A1B0;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 10px;
+}
+
+#section1{
+    width: 100%;
+    height: 15rem;
+    background-color: #FDDDE4;
+    display: flex;
+}
+
+#section1div{
+    height: 15rem;
+    width: 50%;
+}
+
+#section1div p{
+    padding-left: 4rem;
+    padding-top: 3rem;
+    letter-spacing: 5px;
+    font-size: small;
+}
+
+#section1div h1{
+    padding-left: 4rem;
+    font-size: 4rem;
+    letter-spacing: 3px;
+    word-spacing: 3px;
+}
+
+#section1div h4{
+    padding-left: 4rem;
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.divider img {
+    width: 20rem;
+    height: 8rem;
+    object-fit: contain;
+    padding-left: 10rem;
+    padding-bottom: 5rem;
+}
+#section2div{
+    height: 15rem;
+    width: 50%;
+}
+
+#section2div img{
+    height: 15rem;
+    width: 100%;
+    object-fit: cover;
+}
+
+#services-container{
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+    padding: 1rem;
+}
+
+.service-card{
+    width: 100%;
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    background-color: #FFF0F3;
+    border-radius: 10px;
+}
+
+.service-image{
+    width: 40%;
+    flex-shrink: 0;
+    padding: 1rem;
+}
+
+.service-image img{
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.service-content h3{
+    font-weight: bold;
+    line-height: 2rem;
+}
+
+.service-content p{
+    color: black;
+    font-size: small;
+    padding: 0%;
+}
+
+.service-content button{
+    font-weight: bold;
+    padding: 0.5rem;
+    background-color: #bd2143;
+    color: white;
+    border-radius: 30px;
+    margin-top: 1rem;
+    border: none;
+    cursor: pointer;
+}
+#section3div{
+    width: 98%;
+    height: 5rem;
+    background-color: #F4C2CF;
+    margin-left: 0.8rem;
+    border-radius: 1rem;
+    margin-bottom: 2rem;
+    margin-top: 1rem;
+    display: flex;
+}
+
+.calendar-icon {
+    font-size: 45px;
+    color: brown !important;
+    margin-left: 6rem;
+    margin-top: 1rem;
+    padding-left: 5rem;
+}
+
+.line{
+    display: inline-block;
+    width: 2px;
+    height: 50px;
+    background-color: brown;
+    vertical-align: middle;
+    margin-left: 2rem;
+    margin-bottom: 1rem;
+    margin-top: 1rem;
+    margin-right: 2rem;
+}
+
+#section3div p{
+   font-size: medium;
+   color: black;
+   font-weight: bold;
+   margin-top: 1rem;
+   line-height: 2rem;
+}
+
+#section3div h4{
+    color: #bd2143;
+}
+
+#section3div button{
+    margin:1rem;
+    border-radius: 4rem;
+    font-size: medium;
+    padding: 1rem;
+    border: none;
+    background-color: rgb(196, 68, 68);
+    color: white;
+    margin-left: 4rem;
+    cursor: pointer;
+}
+
+footer{
+    width:100%;
+    height: 5rem;
+    background-color: #E8A1B0;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+
+#icon{
+    margin-left: 1rem;
+}
+
+#icon .fa-brands{
+    margin-top: 1rem;
+    margin-left: 1rem;
+    cursor: pointer;
+}
+
+#icon .fa-instagram{
+    background: linear-gradient(45deg, #FEDA75, #FA7E1E, #D62976, #962FBF, #4F5BD5);
+    border-radius: 15px;
+}
+
+#icon .fa-facebook{
+    color: rgb(18, 53, 209) !important;
+}
+
+#icon .fa-youtube{
+    color: rgb(209, 18, 18) !important;
+}
+.linefooter{
+    display: inline-block;
+    width: 2px;
+    height: 30px;
+    background-color: rgb(139, 18, 18);
+    vertical-align: middle;
+    margin-left: 2rem;
+    margin-bottom: 1rem;
+    margin-top: 2rem;
+    margin-right: 2rem;
+}
+
+footer h4{
+    margin-top: 2rem;
+    color: rgb(138, 4, 4);
+    font-weight: bold;
+}
+
+@media (max-width: 768px){
+    #navbar{
+        height: auto;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+    .menubtn{
+        margin-right: 3rem;
+        display: block;
+        color: brown;
+        font-size: 25px;
+        border: none;
+        background: transparent;
+        cursor: pointer;
+    }
+     #navanchor {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        background-color: white;
+        padding: 10px;
+
+    }
+    #navanchor a{
+        padding: 10px;
+    }
+    #navanchor.active{
+       display: flex;
+    }
+    #logodiv {
+        padding-left: 0;
+        padding-right: 0;
+        width: auto;
+    }
+    #logodiv p {
+        margin-left: 1rem;
+        padding-right: 0;
+        white-space: nowrap;
+        font-size: large;
+    }
+    #section1{
+        width: 100%;
+        height: auto;
+        background-color: #FDDDE4;
+        display: flex;
+        flex-direction: column;
+    }
+    #section1div{
+        height: auto;
+        width: 100%;
+    }
+    #section1div p{
+       padding-left: 1rem;
+       padding-top: 4rem;
+       letter-spacing: 2px;
+       font-size: small;
+       white-space: nowrap;
+    }
+    #section1div h1{
+       padding-left: 1rem;
+       font-size: 2rem;
+       letter-spacing: 2px;
+       word-spacing: 2px;
+       white-space: nowrap;
+    }
+    #section1div h4{
+      padding-left: 1rem;
+      white-space: wrap;
+      width: 100%;
+      max-width: 300px;
+      font-size: small;
+    }
+    .divider img {
+       width: 20rem;
+       height: 8rem;
+       object-fit: contain;
+       padding-left: 3rem;
+       padding-bottom: 5rem;
+    }
+    #section2div{
+      height: auto;
+      width: 100%;
+      margin-top: -4rem;
+    }
+
+    #section2div img{
+       height: auto;
+       width: 100%;
+       object-fit: cover;
+    }
+
+    #services-container{
+     width: 100%;
+     display: grid;
+     grid-template-columns: repeat(1, minmax(0, 1fr));
+     gap: 1rem;
+     padding: 1rem;
+    }
+
+    #section3div{
+        width: auto;
+        height: auto;
+        background-color: #F4C2CF;
+        margin-left: 0.8rem;
+        border-radius: 1rem;
+        margin-bottom: 2rem;
+        margin-right: 1rem;
+        margin-top: 1rem;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .calendar-icon {
+       font-size: 2rem;
+       color: brown !important;
+       margin-top: 4rem;
+       margin-left: 1rem;
+       padding: 0px;
+       text-align: center;
+    }
+    
+    .line{
+        display: none;
+    }
+
+    #section3div div p{
+        margin-left: 1rem;
+        white-space: nowrap;
+    }
+
+    #section3div div h4{
+        margin-left: 1.2rem;
+    }
+
+    #section3div button{
+        margin-left: 1rem;
+    }
+    footer{
+        display: flex;
+        flex-direction: column;
+        height: auto;
+        white-space: nowrap;
+        flex-wrap: nowrap;
+        align-items: center;
+        height: auto;
+    }
+    footer h4{
+        line-height: 0.4rem;
+    }
+
+    .footerlast{
+        margin-bottom: 2rem;
+    }
+
+    .linefooter{
+        display: none;
+    }
+}
