@@ -510,32 +510,25 @@
     }
 
     #heroSection #div1 h1 {
-        display: inline-block;
-        width: auto;
-        max-width: 100%;
-        padding-left: 0;
-        margin-left: 1.6rem;
-        white-space: nowrap;
-        overflow: hidden;
-        clip-path: none;
-        animation: mobileTyping 4s steps(17, end) infinite;;
-        border-right: none;
-        font-size: 24px;
+    display: inline-block;
+    width: auto;
+    max-width: 100%;
+    padding-left: 0;
+    margin-left: 1.6rem;
+    white-space: nowrap;
+    overflow: hidden;
+    font-size: 24px;
+    border-right: 2px solid brown;
+    animation: mobileTyping 4s steps(17, end) infinite;
+}
+
+@keyframes mobileTyping {
+    0%, 100% {
         clip-path: inset(0 100% 0 0);
     }
 
-    @keyframes mobileTyping {
-        0%, 100% {
-            width: 0;
-        }
-        50%, 90% {
-            width: 19ch;
-        }
-        0%, 100% {
-            clip-path: inset(0 100% 0 0);
-        }
-        50%, 90% {
-           clip-path: inset(0 0 0 0);
-        }
+    50%, 90% {
+        clip-path: inset(0 0 0 0);
     }
+}
 }
