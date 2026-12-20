@@ -107,6 +107,11 @@ p{
     color: rgb(65, 27, 27);
 }
 
+* {
+    -webkit-tap-highlight-color: transparent;
+    -webkit-touch-callout: none;
+}
+
 @media (max-width: 768px){
     #navbar{
         height: auto;

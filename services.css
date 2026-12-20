@@ -288,6 +288,11 @@ footer h4{
     font-weight: bold;
 }
 
+* {
+    -webkit-tap-highlight-color: transparent;
+    -webkit-touch-callout: none;
+}
+
 @media (max-width: 768px){
     #navbar{
         height: auto;

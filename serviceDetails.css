@@ -138,7 +138,10 @@ section.active {
     display: block;
 }
 
-
+* {
+    -webkit-tap-highlight-color: transparent;
+    -webkit-touch-callout: none;
+}
 
 @media (max-width: 768px) {
     .haircarediv2{
