@@ -77,20 +77,24 @@
 }
 
 #heroSection #div1 h1 {
+    display: inline-block;
+    width: 0;
     overflow: hidden;
     white-space: nowrap;
-    width: 0;
-    max-width: 55%;
+    max-width: none;
     font-size: clamp(18px, 3vw, 32px);
-    animation: typing 4s steps(17) infinite;
+    animation: typing 4s steps(17, end) infinite;
     border-right: 2px solid brown;
 }
 
 @keyframes typing {
-    0% { width: 0; }
-    50% { width: 45%; }
-    90% { width: 45%; }
-    100% { width: 0; }
+    0%, 100% {
+        width: 0;
+    }
+
+    50%, 90% {
+        width: 19ch;
+    }
 }
 
 #heroSection{
@@ -502,6 +506,3 @@
         gap: 20px;
     }
 }
-
-
-
